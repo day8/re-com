@@ -1,3 +1,8 @@
+## 2.29.7 (Unreleased)
+
+#### Fixed
+- `bar-tabs`: `:tooltip-fn` is called with the tab again, as documented, instead of the tab's id. [#384](https://github.com/day8/re-com/issues/384)
+
 ## 2.29.6 (2026-11-24)
 
 #### Fixed

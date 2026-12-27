@@ -109,7 +109,7 @@
                                                   :on-change on-change}
                                      tooltip-part (or
                                                    (:tooltip t)
-                                                   (when tooltip-fn (tooltip-fn id))
+                                                   (when tooltip-fn (tooltip-fn t))
                                                    (-> props :parts :tooltip-label))
                                      button-part (part ::button
                                                    {:key        t
